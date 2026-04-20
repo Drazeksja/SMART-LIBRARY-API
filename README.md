@@ -1,8 +1,3 @@
-Berikut **README.md siap copas** untuk proyek kamu 👇
-
----
-
-```markdown
 # 📚 Smart Library API
 
 REST API sederhana untuk sistem perpustakaan digital yang dibangun menggunakan **Node.js**, **Express**, dan **PostgreSQL (Neon Database)**. API ini mendukung fitur manajemen penulis, kategori, anggota, buku, dan peminjaman.
